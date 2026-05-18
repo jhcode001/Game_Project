@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calamity Wheel</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="instructions">
+        <h2>Instructions</h2>
+        <p><strong>Play just click the button<br>
+            Buy upgrades in the Shop <br>
+            Spin the wheel by the shop for rewarsd</strong>
+        
+        </p>
+        <h2>Formula(for clicker)</h2>
+        <p id="intruct">1 = 1 / per click</p>
+    </div>
+
+    <button id="btnextra" onclick="resetGame()">Reset Save</button>
+    <h1 class="title">Wheel Clamity</h1>
+    <div id="divstuff">
+        <button id="btnstats" style="width: 55px; background-color: gray;" onclick="clickyui()">Main</button>
+        <button id="btnstats" style="background-color: red;" onclick="Shopui()">Shop/Wheel</button>
+        <button id="btnstats" style="background-color: lightcyan;" onclick="Sal()">free admin</button>
+    </div>
+    <div id="divydivdiv">
+
+        
+    <div class="statsstuff" id="statsgui">
+        <div class="statthingything"><p>Clicks</p></div>
+        <div class="statthingythingthing"><p id="TotalStat"></p></div>
+        <div class="statthingything"><p>Multi</p></div>
+        <div class="statthingythingthing"><p id="TotalMulti"></p></div>
+        <div class="statthingything"><p>Addon/Base</p></div>
+        <div class="statthingythingthing"><p id="TotalAddon"></p></div>
+    </div>
+
+    <div id="container">
+        <h1>Clicker stuff</h1>
+        <button id="btnclick" type="button" onclick="clicker()">Click</button>
+    </div>
+    </div>
+    
+</body>
+</html>
